@@ -1,0 +1,12 @@
+.send-form{
+    justify-content: center;
+    display: flex;
+}
+
+.send-form .result{
+    background: #9451bbad;
+    border-radius: 10px;
+    color: #000;
+    font-weight: 600;
+    cursor: pointer;
+}
